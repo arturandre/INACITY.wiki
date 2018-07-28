@@ -1,3 +1,7 @@
+Pre-requirements:
+* Python 3.6
+* Node 8.1
+
 # Windows
 1. Download the repository
 2. Go to django_website folder and execute:
@@ -29,4 +33,9 @@
     * 8.2 `python .\manage.py shell`
     * 8.3 `from django_website import load`
     * 8.4 `load.run(False)`
+    * `CTRL-Z`
+    * `ENTER`
+9. Got to the folder **INACITY_nodejs\** and run the following commands:
+    * 9.1 `npm i`
+    
 
