@@ -4,6 +4,15 @@
      * `pip install -r requirements.txt`
 3. Install [OSGeo4W](https://trac.osgeo.org/osgeo4w/)
 4. Install [Postgres 9.6.9](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
+    4.1 Add `C:\Program Files\PostgreSQL\9.6\bin` to the PATH environment variable 
 5. Install [PostGIS 2.4.4-1](https://download.osgeo.org/postgis/windows/pg96/)
     5.1 Select the option **Create spatial database** 
     5.2 Select **YES** to all options
+6. Run the following commands at the console (replace **mypassword** for a real password):
+    * `psql -U postgres`
+    * `CREATE USER "INACITYUser" WITH LOGIN CREATEDB CONNECTION LIMIT -1 PASSWORD '`**mypassword**`';`
+    * `CREATE DATABASE "INACITYdb" WITH OWNER = "INACITYUser" TEMPLATE = postgis_24_sample ENCODING = 'UTF8' CONNECTION LIMIT = -1;`
+    * `CTRL-Z`
+    * `ENTER`
+7. Edit the **settings.py** file at **django_website\django_website**
+    7.1 At the **DATABASES** section 
