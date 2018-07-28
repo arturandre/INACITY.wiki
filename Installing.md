@@ -17,7 +17,7 @@ Pre-requirements:
 5. Install [PostGIS 2.4.4-1](https://download.osgeo.org/postgis/windows/pg96/)
     * 5.1 Select the option **Create spatial database** 
     * 5.2 Select **YES** to all options
-6. Run the following commands at the console (replace **mypassword** for a real password):
+6. Run the following commands at the **Power Shell** (replace **mypassword** for a real password):
     * `psql -U postgres`
     * `CREATE USER "INACITYUser" WITH LOGIN CREATEDB CONNECTION LIMIT -1 PASSWORD '`**mypassword**`';`
     * `CREATE DATABASE "INACITYdb" WITH OWNER = "INACITYUser" TEMPLATE = postgis_24_sample ENCODING = 'UTF8' CONNECTION LIMIT = -1;`
@@ -37,5 +37,9 @@ Pre-requirements:
     * `ENTER`
 9. Got to the folder **INACITY_nodejs\** and run the following commands:
     * 9.1 `npm i`
+    * 9.2 `Start-Process "cmd.exe" "/c npm start"`
+    * 9.3 Go back to **django_website\**
+    * 9.4 `Start-Process "cmd.exe" "/c python .\manage.py runserver 0:8000"`
+
     
 
