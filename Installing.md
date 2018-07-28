@@ -24,3 +24,9 @@
         * 7.1.1 **NAME** (i.e. INACITYdb)
         * 7.1.2 **USER** (i.e. INACITYUser)
         * 7.1.3 **PASSWORD** (i.e. mypqssword)
+8. Go to the folder **django_website\** and the following commands:
+    * 8.1 `python .\manage.py migrate django_website`
+    * 8.2 `python .\manage.py shell`
+    * 8.3 `from django_website import load`
+    * 8.4 `load.run(False)`
+
