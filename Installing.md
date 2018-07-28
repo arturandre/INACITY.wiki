@@ -4,10 +4,15 @@
      * `pip install -r requirements.txt`
 3. Install [OSGeo4W](https://trac.osgeo.org/osgeo4w/)
 4. Install [Postgres 9.6.9](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
-    4.1 Add `C:\Program Files\PostgreSQL\9.6\bin` to the PATH environment variable 
+    * 4.1 Add `C:\Program Files\PostgreSQL\9.6\bin` to the PATH environment variable
+    * 4.2 Add `C:\OSGeo4W64\bin` to the PATH environment variable
+    * 4.3 Create/update the variable `OSGEO4W_ROOT` with value `C:\OSGeo4W64\`
+    * 4.4 Create/update the variable `GDAL_DATA` with value `%OSGEO4W_ROOT%\share\gdal`
+    * 4.5 Create/update the variable `PROJ_LIB` with value `%OSGEO4W_ROOT%\share\proj`
+    * 4.6 Create/update the variable `PYTHON_ROOT` with value `C:\Python36` **(that is, the real path to your python install)**
 5. Install [PostGIS 2.4.4-1](https://download.osgeo.org/postgis/windows/pg96/)
-    5.1 Select the option **Create spatial database** 
-    5.2 Select **YES** to all options
+    * 5.1 Select the option **Create spatial database** 
+    * 5.2 Select **YES** to all options
 6. Run the following commands at the console (replace **mypassword** for a real password):
     * `psql -U postgres`
     * `CREATE USER "INACITYUser" WITH LOGIN CREATEDB CONNECTION LIMIT -1 PASSWORD '`**mypassword**`';`
@@ -15,4 +20,7 @@
     * `CTRL-Z`
     * `ENTER`
 7. Edit the **settings.py** file at **django_website\django_website**
-    7.1 At the **DATABASES** section 
+    7.1 At the **DATABASES** section insert the correct:
+        * 7.1.1 **NAME** (i.e. INACITYdb)
+        * 7.1.2 **USER** (i.e. INACITYUser)
+        * 7.1.3 **PASSWORD** (i.e. mypqssword)
