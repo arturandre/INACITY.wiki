@@ -2,7 +2,7 @@
 1. Download the repository
 2. Go to django_website folder and execute:
      * `pip install -r requirements.txt`
-3. Install [OSGeo4W](https://trac.osgeo.org/osgeo4w/)
+3. Install [OSGeo4W](https://trac.osgeo.org/osgeo4w/) **64bit**
 4. Install [Postgres 9.6.9](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
     * 4.1 Add `C:\Program Files\PostgreSQL\9.6\bin` to the PATH environment variable
     * 4.2 Add `C:\OSGeo4W64\bin` to the PATH environment variable
