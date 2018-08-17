@@ -2,6 +2,15 @@ Pre-requirements:
 * Python 3.6
 * Node 8.1
 
+# MacOS/Ubuntu
+
+1. Download the repository
+2. Go to django_website folder and execute:
+     * `pip install -r requirements.txt`
+3. Install the GDAL (geographical libs):
+    * `sudo apt-get install binutils libproj-dev gdal-bin`
+4. Install python3-tk:
+    * `python3-tk`
 # Windows
 1. Download the repository
 2. Go to django_website folder and execute:
