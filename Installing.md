@@ -2,15 +2,26 @@ Pre-requirements:
 * Python 3.6
 * Node 8.1
 
-# MacOS/Ubuntu
+# MacOS
+TODO
+
+#Ubuntu 18.04
 
 1. Download the repository
+    1.1. (Optional) Create a virtual environment:
+    1.2. `apt-get install python3-venv`
+    1.3. python3 -m venv inacity_venv
+    1.4. source ./inacity_env/bin/activate
 2. Go to django_website folder and execute:
      * `pip install -r requirements.txt`
 3. Install the GDAL (geographical libs):
     * `sudo apt-get install binutils libproj-dev gdal-bin`
 4. Install python3-tk:
     * `python3-tk`
+5. Set the database:
+    * (TODO)
+6. Go to the INACITY's django app at *INACITY_python/django_website/* and run:
+     * `python3 ./manage.py runserver 0:8000`
 # Windows
 1. Download the repository
 2. Go to django_website folder and execute:
