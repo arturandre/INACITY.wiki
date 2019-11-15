@@ -12,7 +12,7 @@
 
 `cd data`
 
-`neo4j-admin dump --database=graph.db --to=./graphdb2.dump`
+`neo4j-admin dump --database=graph.db --to=./graphdb.dump`
 
 
 # To load it:
