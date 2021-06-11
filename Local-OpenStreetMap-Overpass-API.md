@@ -27,3 +27,18 @@ docker run \
   -p 8007:80 \
   --name overpass_world \
   wiktorn/overpass-api
+
+## (Re)starting the docker container
+
+If for some reason the container stops one after (re)starting possibly it will occur the following error:
+
+* INFO gave up: fetch_diff entered FATAL state, too many start retries too quickly *
+
+A possible workaround is to connect into the container and start manually the dispatcher:
+```
+docker exec -it *CONTAINER_ID* bash
+cd /app/bin
+nohup dispatcher_start.sh &
+```
+After that CTRL-P Q should escape the container.
+```
