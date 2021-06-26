@@ -6,7 +6,12 @@ INACITY's back-end is designed in such a way that allows easy coupling of new Ge
 
 The diagram below illustrates the relationship between managers, abstract classes, and derived counterparts. Each manager is responsible for delegating requests from some front-end client to the components responsible for collecting urban imagery, GIS data, and data extracted by some Image Filter.
 
-![INACITY back end class diagram.](https://github.com/arturandre/INACITY/blob/master/django_website/docs/diagrams/backendDiagram.png)
+![INACITY back end components.](https://github.com/arturandre/INACITY/blob/master/django_website/docs/diagrams/backendDiagram.png)
+
+The following class diagram shows the Manager classes (following the Strategy design pattern) and the subclasses of the `MapMiner`, `ImageProvider` and `ImageFilter` abstract base classes. By subclassing such base classes one can create new modules into INACITY extending it to allow queries in new Geographical Information Systems, Imagery Providers (e.g. KartaView) and extract or process the collected images with new `ImageFilter` subclasses.
+
+![INACITY back end class diagram.](https://github.com/arturandre/INACITY/blob/master/django_website/docs/diagrams/inacity_components.png)
+
 
 ## The front-end
 
