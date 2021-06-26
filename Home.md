@@ -1,1 +1,1 @@
-Welcome to the INACITY_python wiki!
+Welcome to the INACITY wiki!
